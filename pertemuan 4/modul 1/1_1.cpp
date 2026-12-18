@@ -16,11 +16,7 @@ int main()
                 arr[i][j][k] = n;
                 cout << arr[i][j][k] << "\t";
                 if (k < 3) cout << " - \t"; 
-                if (k % 2 == 0) {
-                    n -= 1;
-                } else {
-                    n += 2;
-                }
+                n *= 2;
             }
             cout << "\n";
         }
